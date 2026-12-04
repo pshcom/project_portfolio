@@ -77,7 +77,7 @@ const projects = [
       title: '포트폴리오', type: '웹사이트', 
       summary: '모든 프로젝트 기록을 보여주는 웹사이트 입니다.', 
       learn: '전체 내용 복습 및 Vercel 배포', 
-      url: 'https://github.com/pshcom/project_portfolio' }
+      url: 'https://pshcom.github.io/project_portfolio/' }
 ];
 /* ===== 영역 3. 카드 하나 만들기 =====
    프로젝트 정보 하나를 받아서, 카드 요소 하나를 만들어 돌려주는 함수입니다.
